@@ -1,6 +1,6 @@
 * acronym for **T**ime **A**nnotated **I**nstruction **S**et **C**omputer.
 * like any other **ISC** (R**ISC** or C**ISC**) TA**ISC** is a hardware concept. TAISC is currently only available and implemented as a VM (virtual machine).
-* TAISC is a middle layer and locates at the very low end of the 2nd layer (just above the PHY) of the OSI model: the Data Link Layer.
+* TAISC is a middle layer and locates regarding the the OSI model at the very low end of the 2nd layer : the Data Link Layer so just above the PHY.
 * TAISC runs on constrained embedded devices and only needs limited resources (typical 10KB ROM, 2K RAM).
 * MAC's (lower) are written in a C dialect, are platform independent and typically compiled to 2KB ROM, and can be updated on the fly (without the need of restarting the network stack). 
 * The Real Time MAC (lower) is being executed by TAISC in little fragments (instructions). In contrast to e.g. RISC where successive instructions are being executed asap one after the other, TAISC instructions are time annotated and executed on time, where time can be derived from any kind of source:
