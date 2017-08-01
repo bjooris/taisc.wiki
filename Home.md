@@ -16,5 +16,8 @@
 * TAISC runs in the Cooja simualtor (RM090: msp430f5437 and cc2520 platform)
 * CSMA, TDMA, ContikiMAC are available for TAISC.
 
+# References:
+* [snapMAC](http://www.sciencedirect.com/science/article/pii/S1570870514000158)
+* [TAISC](https://www.researchgate.net/publication/302476662_TAISC_A_cross-platform_MAC_protocol_compiler_and_execution_engine)
 
 
