@@ -1,5 +1,3 @@
-* **TAISC**
-
 * acronym for **T**ime **A**nnotated **I**nstruction **S**et **C**omputer.
 * like any other **ISC** (R**ISC** or C**ISC**) TA**ISC** is a hardware concept and is currently implemented as a VM (virtual machine).
 * TAISC is a middle layer and locates at the very low end of the 2nd layer (just above the PHY) of the OSI model: the Data Link Layer.
