@@ -2,7 +2,6 @@
 
 * acronym for **T**ime **A**nnotated **I**nstruction **S**et **C**omputer.
 * like any other ISC (RISC or CISC) TAISC is a hardware concept and currently it is implemented as a VM (virtual machine).
-* TAISC  was compiled towards msp430, ARM-cortex M3 and M9.
 * TAISC is a middle layer and locates at the very low end of the 2nd layer (just above the PHY) of the OSI model: Data Link Layer.
 * TAISC runs on constrained embedded devices and only needs limited resources (typical 10KB ROM, 2K RAM).
 * MAC's (lower) are written in a C dialect, are platform independent and typically compiled to 2KB ROM, and can be updated on the fly (without the need of restarting the network stack). 
@@ -12,6 +11,9 @@
 **MAC related e.g. TDMA slot time
 * As the radio on constrained embedded device is the only link to the world and it is a high power consumer we force to run these TAISC instructions (radio primitives) at the highest possible priority.
 * The less time critical (no Real Time) upper MAC runs above TAISC in a task or process being supported by the OS. Currently TAISC has been integrated in Contiki and Tinyos.
+* TAISC  was compiled towards msp430, ARM-cortex M3 and M9 in combination with these radios: cc1200, cc2520, cc2538 and an in house SDR implementation of the 802.15.4 standard.
+* TAISC runs in the Cooja simualtor (RM090: msp430f5437 and cc2520 platform)
+* CSMA, TDMA, ContikiMAC are available for TAISC.
 
 
 
