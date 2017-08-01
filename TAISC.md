@@ -7,7 +7,7 @@
     * hardware e.g. oscillator settling
     * radio standard related e.g. rx-tx-turnaround
     * MAC related e.g. TDMA slot time
-* As the radio on constrained embedded device is the only link to the world and it is a high power consumer we force to run these TAISC instructions (radio primitives) at the highest possible priority.
+* As the radio chip on constrained embedded device is the only link to the outside world and it is a high power consumer we force to run these TAISC instructions (radio primitives) at the highest possible priority.
 * The less time critical (no Real Time) upper MAC runs above TAISC in a task or process being supported by the OS. Currently TAISC has been integrated in Contiki and Tinyos. Typical upper MAC functionalities are e.g. encapsulating the payload with the right headers and footers, keeping track of neighbor tables and implementing 
  the update of a TSCH slot.
 * TAISC  was compiled towards msp430, ARM-cortex M3 and M9 in combination with these radios: cc1200, cc2520, cc2538 and an in house SDR implementation of the 802.15.4 standard.
