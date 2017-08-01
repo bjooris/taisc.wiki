@@ -1,5 +1,5 @@
 * acronym for **T**ime **A**nnotated **I**nstruction **S**et **C**omputer.
-* like any other **ISC** (R**ISC** or C**ISC**) TA**ISC** is a hardware concept and is currently implemented as a VM (virtual machine).
+* like any other **ISC** (R**ISC** or C**ISC**) TA**ISC** is a hardware concept. TAISC is currently only available and implemented as a VM (virtual machine).
 * TAISC is a middle layer and locates at the very low end of the 2nd layer (just above the PHY) of the OSI model: the Data Link Layer.
 * TAISC runs on constrained embedded devices and only needs limited resources (typical 10KB ROM, 2K RAM).
 * MAC's (lower) are written in a C dialect, are platform independent and typically compiled to 2KB ROM, and can be updated on the fly (without the need of restarting the network stack). 
